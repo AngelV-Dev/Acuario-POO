@@ -32,6 +32,22 @@ fun construirAcuario() {
 
 }
 
+fun crearPeces() {
+    val tiburon = Tiburon()
+    val pezPayaso = PezPayaso()
+    val angel = PezAngel()
+
+    println("Tiburón color: ${tiburon.color}")
+    tiburon.comer()
+
+    println("Pez Payaso color: ${pezPayaso.color}")
+    pezPayaso.comer()
+
+    println("Pez Ángel color: ${angel.color}")
+    angel.comer()
+}
+
 fun main() {
     construirAcuario()
+    crearPeces()
 }
